@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://vemreyilmaz.com">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/veysel-emre-yilmaz/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://vemreyilmaz.com/blog">Blog</a> &nbsp;·&nbsp;
-  <a href="mailto:yilmazvemre@gmail.com">Email</a>
+  <a href="https://vemreyilmaz.com"><img src="./btn-portfolio.svg" height="34" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/veysel-emre-yilmaz/"><img src="./btn-linkedin.svg" height="34" alt="LinkedIn" /></a>
+  <a href="https://vemreyilmaz.com/blog"><img src="./btn-blog.svg" height="34" alt="Blog" /></a>
+  <a href="mailto:yilmazvemre@gmail.com"><img src="./btn-email.svg" height="34" alt="Email" /></a>
 </p>

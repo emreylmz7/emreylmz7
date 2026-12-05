@@ -1,9 +1,8 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B88C3&center=true&vCenter=true&width=500&lines=Software+Engineer;.NET+%7C+Microservices+%7C+Clean+Architecture" alt="Typing SVG" />
-</div>
+<h1 align="center">Veysel Emre Yılmaz</h1>
+<p align="center">Software engineer building backend systems, web apps and AI-powered tools.</p>
 
 <div align="center">
-  
+
   [![Portfolio](https://img.shields.io/badge/Portfolio-vemreyilmaz.com-3B88C3?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vemreyilmaz.com)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veysel-emre-yilmaz/)
   [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yilmazvemre@gmail.com)
@@ -13,23 +12,35 @@
 
 ---
 
-### About Me
+### About
 
-Mid-Level Software Engineer with 2+ years of experience specializing in the **.NET ecosystem** and **Microservices architecture**. Building scalable backend systems with Clean Architecture, CQRS, and DDD.
-
-- 🏢 Currently at **Dotlantis** — enterprise e-commerce & ERP solutions
-- 🔧 Focused on **scalable backend systems** and **API performance optimization**
-- 🧱 Advocate for **Clean Architecture**, **CQRS**, and **Domain-Driven Design**
-- ☁️ Experienced with **Docker**, **Azure DevOps**, and **CI/CD** pipelines
-- 🌐 Portfolio: **[vemreyilmaz.com](https://vemreyilmaz.com)**
+- 🏢 Software engineer at **Dotlantis**, working on ERP integrations, e-commerce and B2B platforms
+- 🧱 Backend focus: .NET, Clean Architecture, CQRS, real-time systems
+- 🌐 Also ship frontends and mobile: React, Angular, TypeScript, Kotlin
+- 🤖 Currently building AI-assisted tools and agent workflows
 
 ---
 
-### Tech Stack
+### Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [IoT Thermal Monitor](https://github.com/emreylmz7/IoT-Thermal-Monitor) | Real-time temperature monitoring with live alerts · [demo](https://iot-thermal-monitor.netlify.app) | .NET 8, SignalR, Angular |
+| [Dotis](https://github.com/emreylmz7/Dotis) | Telegram bot that turns team messages into GitHub issues | TypeScript, Docker |
+| [Quizify](https://github.com/emreylmz7/AIQuizApp) | AI-generated quizzes on any topic · [demo](https://letquizify.netlify.app/) | React, Gemini API |
+| [Medical Dictionary](https://github.com/emreylmz7/MedicalDictionary) | Android app for medical students, with AI explanations | Kotlin, Jetpack Compose |
+| [Clean Architecture Setup](https://github.com/emreylmz7/CleanArchitectureSetup) | Starter template for testable .NET services | .NET, Aspire, Scalar |
+| [RabbitMQ Order App](https://github.com/emreylmz7/RabbitMQOrderApp) | Asynchronous order processing between microservices | .NET, RabbitMQ |
+
+---
+
+### Tech stack
 
 ```text
-Backend       .NET 6+  ·  ASP.NET Core  ·  C#  ·  EF Core  ·  Dapper
-Architecture  Clean Architecture  ·  CQRS  ·  DDD  ·  Microservices
-Database      MSSQL  ·  PostgreSQL  ·  MongoDB  ·  Redis  ·  Elasticsearch
-DevOps        Docker  ·  Azure DevOps  ·  GitHub Actions  ·  RabbitMQ
-Frontend      Angular  ·  React  ·  TypeScript  ·  Tailwind CSS
+Backend       C#  ·  ASP.NET Core  ·  EF Core  ·  Dapper  ·  SignalR
+Frontend      React  ·  Angular  ·  TypeScript  ·  Tailwind CSS  ·  Astro
+Mobile        Kotlin  ·  Jetpack Compose
+Data          MSSQL  ·  PostgreSQL  ·  MongoDB  ·  Redis  ·  Elasticsearch
+DevOps        Docker  ·  GitHub Actions  ·  Azure DevOps  ·  RabbitMQ
+AI            Gemini / OpenAI APIs  ·  MCP  ·  agent workflows
+```

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <radialGradient id="light" cx="0.3" cy="0" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="#09090b"/>
+    <rect width="1200" height="300" fill="url(#light)"/>
+    <rect x="0" y="0" width="1200" height="1" fill="url(#edge)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#27272a"/>
+
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+    <text x="72" y="104" font-size="16" font-weight="600" letter-spacing="3" fill="#71717a">SOFTWARE ENGINEER</text>
+    <text x="70" y="172" font-size="60" font-weight="600" letter-spacing="-1.5" fill="#fafafa">Veysel Emre Yılmaz</text>
+    <text x="72" y="216" font-size="24" fill="#a1a1aa">Backend systems, web apps and AI tools.</text>
+  </g>
+
+  <rect x="800" y="68" width="1" height="190" fill="#27272a"/>
+
+  <g font-family="Cascadia Code, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5">
+    <text x="840" y="92" fill="#71717a">WORKING AT</text>
+    <text x="840" y="156" fill="#71717a">FOCUS</text>
+    <text x="840" y="220" fill="#71717a">BASED IN</text>
+  </g>
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="22" fill="#e4e4e7">
+    <text x="840" y="120">Dotlantis</text>
+    <text x="840" y="184">.NET · React · AI agents</text>
+    <text x="840" y="248">Turkey</text>
+  </g>
+</svg>
